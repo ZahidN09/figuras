@@ -5,6 +5,11 @@ public class Figura {
 	private String nombre;
 	private String color;
 	
+	@Override
+	public String toString() {
+		return "Nombre: " + this.nombre + " ; Color: " + this.color;
+	}
+	
 	public String getNombre() {
 		return nombre;
 	}
