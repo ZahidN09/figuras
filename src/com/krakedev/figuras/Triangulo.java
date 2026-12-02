@@ -18,6 +18,15 @@ public class Triangulo extends Figura {
 		return lado1 + lado2 +lado3;
 	}
 
+	@Override
+	public double calcularArea() {
+		double semiperimetro = this.calcularPerimetro()/2.0;
+		double a = semiperimetro - lado1;
+		double b = semiperimetro - lado2;
+		double c = semiperimetro - lado3;
+		return Math.sqrt(semiperimetro*a*b*c);
+	}
+	
 	public int getLado1() {
 		return lado1;
 	}
