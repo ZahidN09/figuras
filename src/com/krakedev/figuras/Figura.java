@@ -15,6 +15,10 @@ public class Figura {
 		return "Nombre: " + this.nombre + " ; Color: " + this.color;
 	}
 
+	public int calcularPerimetro() {
+		return 0;
+	}
+	
 	public String getNombre() {
 		return nombre;
 	}
