@@ -10,7 +10,7 @@ public class TestFiguras {
 		
 		Figura fig1 = new Figura("Figura 1","Rojo");
 		Cuadrado cuad1 = new Cuadrado("Cuadrado 1","Azúl",1);
-		Triangulo tri1 = new Triangulo("Triangulo 1","Verde");
+		Triangulo tri1 = new Triangulo("Triangulo 1","Verde",1,1,1);
 		
 		System.out.println(fig1);
 		System.out.println(cuad1);
