@@ -8,16 +8,9 @@ public class TestFiguras {
 
 	public static void main(String[] args) {
 		
-		Figura fig1 = new Figura();
-		Cuadrado cuad1 = new Cuadrado();
-		Triangulo tri1 = new Triangulo();
-		
-		fig1.setNombre("Figura 1");
-		fig1.setColor("Rojo");
-		cuad1.setNombre("Cuadrado 1");
-		cuad1.setColor("Azúl");
-		tri1.setNombre("Triangulo 1");
-		tri1.setColor("Verde");
+		Figura fig1 = new Figura("Figura 1","Rojo");
+		Cuadrado cuad1 = new Cuadrado("Cuadrado 1","Azúl");
+		Triangulo tri1 = new Triangulo("Triangulo 1","Verde");
 		
 		System.out.println(fig1);
 		System.out.println(cuad1);
