@@ -4,6 +4,7 @@ import com.krakedev.figuras.Cuadrado;
 import com.krakedev.figuras.Figura;
 import com.krakedev.figuras.Graficador;
 import com.krakedev.figuras.Rectangulo;
+import com.krakedev.figuras.Triangulo;
 
 public class TestGraficar {
 
@@ -11,14 +12,14 @@ public class TestGraficar {
 
 		Graficador graficador = new Graficador();
 		Figura fig1 = new Figura("Figura 1","Rojo");
-		Rectangulo rec1 = new Rectangulo("Rectángulo 1", "Amarillo",2,3);
-		Cuadrado cuad1 = new Cuadrado("Cuadrado 1","Azúl",1);
-		
+		Rectangulo rec1 = new Rectangulo("Rectángulo 1", "Amarillo",3,4);
+		Cuadrado cuad1 = new Cuadrado("Cuadrado 1","Azúl",5);
+		Triangulo tri1 = new Triangulo("Triangulo 1","Verde",2,2,2);
 		
 		graficador.graficar(fig1);
-		graficador.graficar(cuad1);
 		graficador.graficar(rec1);
-
+		graficador.graficar(cuad1);
+		graficador.graficar(tri1);
 	}
 
 }
