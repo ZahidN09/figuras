@@ -15,7 +15,7 @@ public abstract class Figura {
 		return "Nombre: " + this.nombre + " ; Color: " + this.color;
 	}
 
-	public abstract int calcularArea();
+	public abstract double calcularArea();
 	public abstract int calcularPerimetro();
 
 	public String getNombre() {
