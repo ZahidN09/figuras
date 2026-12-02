@@ -1,6 +1,6 @@
 package com.krakedev.figuras;
 
-public class Figura {
+public abstract class Figura {
 
 	private String nombre;
 	private String color;
@@ -15,13 +15,8 @@ public class Figura {
 		return "Nombre: " + this.nombre + " ; Color: " + this.color;
 	}
 
-	public int calcularPerimetro() {
-		return 0;
-	}
-
-	public double calcularArea() {
-		return 0;
-	}
+	public abstract int calcularArea();
+	public abstract int calcularPerimetro();
 
 	public String getNombre() {
 		return nombre;
